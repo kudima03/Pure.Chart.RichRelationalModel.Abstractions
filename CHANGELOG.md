@@ -6,6 +6,22 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [0.1.0-preview.6.0.0] — 2026-12-17
+
+### Added
+
+- **`IChartSeriesRichRelationalModel`** now inherits `Color` (`IString`,
+  the series color as a hex string `#RRGGBB`) from the upstream
+  `IChartSeries` and `IChartSeriesRelationalModel` interfaces.
+
+### Changed
+
+- **Breaking:** implementers of `IChartSeriesRichRelationalModel` must now
+  provide `Color`.
+- Bumped `Pure.Chart.Model.Abstractions` to `0.1.0-preview.3.0.0` and
+  `Pure.Chart.RelationalModel.Abstractions` to `0.1.0-preview.8.0.0`.
+- CI now pins CSharpier through a dotnet tool manifest.
+
 ## [0.1.0-preview.5.1.0] — 2026-11-11
 
 ### Added
