@@ -28,7 +28,7 @@ jobs:
       run: dotnet build --no-restore -warnaserror
     - name: Code style check by dotnet format
       run: dotnet format --verify-no-changes
-    - name: Install csharpier
-      run: dotnet tool install -g csharpier
+    - name: Restore .NET tools
+      run: dotnet tool restore
     - name: Code style check by csharpier
-      run: csharpier check .
+      run: dotnet csharpier check .
