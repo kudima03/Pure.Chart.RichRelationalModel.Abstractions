@@ -21,7 +21,7 @@ identity on the same object.
 |---|---|---|
 | `IChartRichRelationalModel` | `IChart`, `IChartRelationalModel` | Chart entity with title, description, type navigation, axis navigations, series collection, plus `Id`, `TypeId`, `XAxisId`, `YAxisId` FK columns |
 | `IAxisRichRelationalModel` | `IAxis`, `IAxisRelationalModel` | Axis entity with `Legend` property plus `Id` |
-| `IChartSeriesRichRelationalModel` | `IChartSeries`, `IChartSeriesRelationalModel` | Chart series entity with legend, axis-source and line-type properties, plus `Id` and `ChartId` FK |
+| `IChartSeriesRichRelationalModel` | `IChartSeries`, `IChartSeriesRelationalModel` | Chart series entity with legend, axis-source, line-type and color (hex `#RRGGBB`) properties, plus `Id` and `ChartId` FK |
 | `IChartTypeRichRelationalModel` | `IChartType`, `IChartTypeRelationalModel` | Chart-type entity with `Name` property plus `Id` |
 
 All interfaces live in the `Pure.Chart.RichRelationalModel.Abstractions` namespace.
@@ -36,10 +36,10 @@ All interfaces live in the `Pure.Chart.RichRelationalModel.Abstractions` namespa
 
 ## Dependencies
 
-- [`Pure.Chart.Model.Abstractions`](https://github.com/kudima03/Pure.Chart.Model.Abstractions/tree/0.1.0-preview.1.0.0) —
+- [`Pure.Chart.Model.Abstractions`](https://github.com/kudima03/Pure.Chart.Model.Abstractions/tree/0.1.0-preview.3.0.0) —
   chart domain-model interfaces (`IChart`, `IAxis`, `IChartSeries`, `IChartType`) with semantic
   navigation properties
-- [`Pure.Chart.RelationalModel.Abstractions`](https://github.com/kudima03/Pure.Chart.RelationalModel.Abstractions/tree/0.1.0-preview.6.0.0) —
+- [`Pure.Chart.RelationalModel.Abstractions`](https://github.com/kudima03/Pure.Chart.RelationalModel.Abstractions/tree/0.1.0-preview.8.0.0) —
   relational-model interfaces that add `IGuid` identity and foreign-key columns to each chart
   entity
 
